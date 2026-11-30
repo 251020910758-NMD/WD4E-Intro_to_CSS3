@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive JavaScript photo gallery with image previews on hover and focus.">
+  <title>Hanoi Moments | Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to Main Content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">JavaScript DOM Project</p>
+      <h1>Hanoi <span>Moments</span></h1>
+      <p class="subtitle">An interactive gallery of places, colors and everyday life.</p>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="gallery-section" aria-labelledby="gallery-heading">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">Discover the city</p>
+          <h2 id="gallery-heading">A little gallery of Hanoi</h2>
+        </div>
+        <p>Hover over a thumbnail to see it larger.<br>You can also use <strong>Tab</strong> to focus each image.</p>
+      </div>
+      <div id="image" class="preview" role="status" aria-live="polite">Hover over an image below to display here.</div>
+      <div class="gallery-grid" aria-label="Photo gallery">
+        <img class="preview-pic" src="images/lake.svg" alt="Illustration of Hoan Kiem Lake with a tower and trees." title="Hoan Kiem Lake" tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" width="800" height="520">
+        <img class="preview-pic" src="images/temple.svg" alt="Illustration of a Vietnamese temple surrounded by trees." title="Temple of Literature" tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" width="800" height="520">
+        <img class="preview-pic" src="images/coffee.svg" alt="Illustration of Vietnamese iced coffee by a window." title="Hanoi Coffee" tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" width="800" height="520">
+        <img class="preview-pic" src="images/street.svg" alt="Illustration of colorful historic houses in Hanoi's Old Quarter." title="Old Quarter Streets" tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" width="800" height="520">
+        <img class="preview-pic" src="images/market.svg" alt="Illustration of Hanoi market stalls with lanterns and flowers." title="Weekend Market" tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" width="800" height="520">
+        <img class="preview-pic" src="images/bridge.svg" alt="Illustration of Long Bien Bridge above the river at sunset." title="Long Bien Bridge" tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" width="800" height="520">
+        <img class="preview-pic" src="images/flowers.svg" alt="Illustration of vibrant flowers in a market basket." title="Flower Market" tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" width="800" height="520">
+        <img class="preview-pic" src="images/food.svg" alt="Illustration of a bowl of noodles with herbs." title="Street Food" tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" width="800" height="520">
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Hanoi Moments · An original interactive gallery built with HTML, CSS and JavaScript.</p>
+  </footer>
+</body>
+</html>
