@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A short presentation about the Hanoi in Nine Moments responsive web design project.">
+<title>Short Presentation | Hanoi in Nine Moments</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef2eb;color:#193c2d;font-family:Arial,Helvetica,sans-serif;line-height:1.5}a{color:#09563c}a:focus-visible,button:focus-visible{outline:3px solid #b06a20;outline-offset:4px}.skip{position:absolute;top:-90px;left:10px;background:#fff;padding:12px}.skip:focus{top:10px}header{padding:24px;text-align:center;background:#143e31;color:#fff}h1{margin:0;font-size:clamp(1.5rem,4vw,2.5rem)}main{padding:22px}.stage{min-height:460px;background:#fff;border:1px solid #cbd9cf;border-radius:18px;padding:clamp(20px,5vw,60px);box-shadow:0 13px 33px #153b2f16}.kicker{font-size:.88rem;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:#5c6d5f}.stage h2{font:700 clamp(2.1rem,6vw,4.4rem)/1.12 Georgia,serif;margin:20px 0;color:#143e31}.stage h3{font:700 clamp(1.4rem,3vw,2rem) Georgia,serif;color:#925827}.stage p{font-size:clamp(1.04rem,2vw,1.36rem)}.art{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0}.art div{min-height:80px;border-radius:16px;background:#93bba8}.art div:nth-child(2){background:#e6bd92}.art div:nth-child(3){background:#a1bfd1}.controls{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0;align-items:center}button{font:700 1rem Arial;padding:11px 18px;background:#174b39;color:#fff;border:0;border-radius:8px;cursor:pointer}button:disabled{opacity:.4}#counter{margin-left:auto}.links{padding:14px 20px;background:#fff;border-radius:12px}footer{padding:24px;text-align:center;background:#143e31;color:#fff}footer a{color:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to presentation</a>
+<header><h1>Hanoi in Nine Moments · Short Project Presentation</h1></header>
+<main id="main">
+<section class="stage" aria-live="polite" aria-atomic="true">
+<p class="kicker">RESPONSIVE WEB DESIGN / FINAL PROJECT</p>
+<h2 id="slide-title">Hanoi in Nine Moments</h2>
+<h3 id="slide-sub">Responsive Web Design Portfolio</h3>
+<p id="slide-body">A short presentation about the project and its features.</p>
+<div class="art" aria-hidden="true"><div></div><div></div><div></div></div>
+</section>
+<div class="controls">
+<button type="button" id="prev">Previous</button><button type="button" id="next">Next</button><span id="counter">Slide 1 / 6</span>
+</div>
+<div class="links">
+<p><strong>Main project:</strong> <a href="index.html">View the responsive website</a></p>
+<p><strong>Portfolio:</strong> <a href="portfolio.html">Read the written report and interactive viewport demo</a></p>
+<p><strong>CSS:</strong> <a href="css/style.css">Review the stylesheet</a></p>
+</div>
+</main>
+<footer><p>This is an online slide presentation, not a recording. A separate MP4 presentation file is available in the course submission materials.</p></footer>
+<script>
+const slides=[
+["Hanoi in Nine Moments","Responsive Web Design Portfolio","A short presentation about the project and its features."],
+["The Project","Nine original illustrations","A gallery of Hanoi scenes with captions and descriptive alt text."],
+["Mobile-first Design","One column on phones","The base CSS uses a one-column grid and a 10px gap."],
+["Tablet and Desktop","Layouts adapt automatically","At 772px the grid becomes two columns and figures are circular. At 992px every third figure spans two columns."],
+["Accessibility","Respects user preferences","Dark mode changes figure colors. Reduced motion disables smooth scrolling. Focus indicators help keyboard users."],
+["Source and Next Steps","Open the website and portfolio","The HTML, CSS and source code are published on GitHub. W3C and WAVE checks should be performed separately."]
+];
+let index=0;const title=document.getElementById("slide-title"),sub=document.getElementById("slide-sub"),body=document.getElementById("slide-body"),count=document.getElementById("counter"),prev=document.getElementById("prev"),next=document.getElementById("next");
+function render(){const s=slides[index];title.textContent=s[0];sub.textContent=s[1];body.textContent=s[2];count.textContent="Slide "+(index+1)+" / "+slides.length;prev.disabled=index===0;next.disabled=index===slides.length-1;}
+prev.addEventListener("click",()=>{if(index>0){index--;render();}});
+next.addEventListener("click",()=>{if(index<slides.length-1){index++;render();}});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"&&index<slides.length-1){index++;render();}else if(e.key==="ArrowLeft"&&index>0){index--;render();}});
+render();
+</script>
+</body>
+</html>
