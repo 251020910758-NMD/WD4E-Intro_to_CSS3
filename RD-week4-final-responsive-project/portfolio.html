@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio report and responsive demo for Hanoi in Nine Moments, a responsive web design final project.">
+  <title>Project Portfolio | Hanoi in Nine Moments</title>
+  <style>
+    :root { color-scheme: light; --ink:#18352d; --muted:#526a60; --bg:#f6f8f4; --paper:#fff; --line:#d9e4dc; --accent:#174f3e; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 Arial,Helvetica,sans-serif; }
+    a { color:#075642; text-underline-offset:3px; }
+    a:focus-visible,button:focus-visible { outline:3px solid #ae6c2d; outline-offset:3px; }
+    .skip { position:absolute; top:-90px; left:12px; z-index:3; background:#fff; color:#143d30; padding:12px; }
+    .skip:focus { top:12px; }
+    header { background:#143f32; color:#fff; padding:55px 22px; }
+    header .wrap { max-width:1100px; margin:auto; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.17em; font-weight:800; font-size:.8rem; margin:0 0 10px; }
+    h1,h2,h3 { font-family:Georgia,serif; line-height:1.15; }
+    h1 { font-size:clamp(2.2rem,5vw,4.4rem); margin:0 0 12px; }
+    header p:last-of-type { max-width:720px; color:#f0f5eb; font-size:1.08rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .btn { display:inline-block; border:1px solid #fff; border-radius:9px; padding:10px 17px; color:#fff; text-decoration:none; font-weight:700; }
+    .btn.primary { background:#fff; color:#164637; }
+    main { max-width:1140px; padding:26px 20px 65px; margin:auto; }
+    section { margin-top:28px; border:1px solid var(--line); border-radius:17px; padding:26px; background:var(--paper); }
+    h2 { font-size:1.8rem; margin:0 0 14px; }
+    h3 { font-size:1.17rem; margin:14px 0 9px; }
+    p { margin:0 0 12px; }
+    .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .stat { border-radius:12px; padding:18px; background:#e8f0e9; }
+    .stat strong { display:block; font-size:1.6rem; line-height:1.1; }
+    .stat span { font-size:.87rem; color:#355247; }
+    .controls { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 8px; }
+    button { cursor:pointer; border:2px solid #245541; color:#245541; background:#fff; border-radius:8px; padding:9px 14px; font-weight:700; }
+    button[aria-pressed="true"] { background:#194c39; color:#fff; }
+    .screen-shell { overflow-x:auto; background:#e8eeea; border:1px solid #cddbd2; padding:18px; border-radius:14px; }
+    .screen { margin:0 auto; width:375px; }
+    .screen-label { font-size:.88rem; font-weight:700; margin-bottom:8px; text-align:center; }
+    iframe { display:block; width:100%; height:600px; background:#fff; border:5px solid #2c5044; border-radius:9px; }
+    .small { color:var(--muted); font-size:.91rem; }
+    .grid-two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .item { padding:17px; border:1px solid #dce7de; border-radius:12px; }
+    .item p:last-child { margin:0; }
+    pre { white-space:pre-wrap; overflow-wrap:anywhere; background:#102920; color:#edf6d6; border-radius:12px; padding:18px; font-size:.88rem; line-height:1.55; }
+    .status { padding:15px; border-left:4px solid #997035; background:#f9f3e7; }
+    ul { margin:9px 0 0; padding-left:22px; }
+    footer { text-align:center; padding:30px 20px; background:#153e31; color:#fff; }
+    footer a { color:#fff; }
+    @media (max-width:720px) { .stats,.grid-two { grid-template-columns:1fr; } section { padding:19px; } }
+    @media print {
+      body { background:#fff; }
+      header { padding:22px; }
+      .actions,.controls,.screen-shell { display:none; }
+      section { break-inside:avoid; box-shadow:none; }
+    }
+  </style>
+</head>
+<body>
+<a href="#main-content" class="skip">Skip to portfolio content</a>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Responsive Web Design · Final Portfolio</p>
+    <h1>Hanoi in Nine Moments</h1>
+    <p>A project overview, responsive layout demonstration, stylesheet evidence, and accessibility review for the final course submission.</p>
+    <div class="actions">
+      <a class="btn primary" href="index.html">Open the finished website</a>
+      <a class="btn" href="css/style.css">View the complete CSS file</a>
+      <a class="btn" href="https://github.com/251020910758-NMD/WD4E-Intro_to_CSS3/tree/main/RD-week4-final-responsive-project">View GitHub source</a>
+    </div>
+  </div>
+</header>
+<main id="main-content">
+  <section aria-labelledby="summary-heading">
+    <h2 id="summary-heading">1. Project summary</h2>
+    <p>I built a responsive gallery celebrating nine illustrated scenes from Hanoi. The site is based on the course starter structure but replaces the original photographs and sample paragraphs with new illustrations, descriptive alternative text, and original writing. Its layout adapts to phone, tablet, and large screens. It also respects the user's preferred color scheme and reduced-motion setting.</p>
+    <div class="stats">
+      <div class="stat"><strong>9</strong><span>Original illustrated gallery images</span></div>
+      <div class="stat"><strong>3</strong><span>Screen layout ranges</span></div>
+      <div class="stat"><strong>4</strong><span>CSS media queries</span></div>
+      <div class="stat"><strong>1</strong><span>Shared stylesheet</span></div>
+    </div>
+  </section>
+  <section aria-labelledby="demo-heading">
+    <h2 id="demo-heading">2. Responsive demonstration</h2>
+    <p>Choose a viewport width below. The live website appears inside an embedded browser frame at that width, so peers can inspect the one-column, two-column and expanded-card arrangements without manually resizing their browser.</p>
+    <div class="controls" role="group" aria-label="Choose a demo viewport width">
+      <button type="button" data-width="375" aria-pressed="true">Phone · 375px</button>
+      <button type="button" data-width="820" aria-pressed="false">Tablet · 820px</button>
+      <button type="button" data-width="1100" aria-pressed="false">Desktop · 1100px</button>
+    </div>
+    <div class="screen-shell">
+      <div class="screen" id="screen">
+        <div id="screen-label" class="screen-label">Live preview · 375px wide</div>
+        <iframe title="Live responsive preview of Hanoi in Nine Moments" src="index.html" loading="lazy"></iframe>
+      </div>
+    </div>
+    <p class="small">Live demo: the embedded frame loads the actual submitted site. At 772px the figures become circular and the last spans two columns. At 992px every third figure spans two columns and the circle border radius is removed. The demo is not a W3C or WAVE validation result.</p>
+  </section>
+  <section aria-labelledby="css-heading">
+    <h2 id="css-heading">3. Styling and responsive CSS evidence</h2>
+    <p>The following rules are excerpts from the actual <a href="css/style.css">style.css</a>, not pseudocode.</p>
+    <div class="grid-two">
+      <div>
+        <h3>Mobile-first grid</h3>
+        <pre><code>.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  align-items: stretch;
+  padding-top: 15px;
+}</code></pre>
+      </div>
+      <div>
+        <h3>Tablet and desktop</h3>
+        <pre><code>@media screen and (min-width: 772px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid figure { border-radius: 50%; }
+  .grid figure:last-child { grid-column: span 2; }
+}
+@media screen and (min-width: 992px) {
+  .grid figure { border-radius: 0; }
+  .grid figure:nth-child(3n) { grid-column: span 2; }
+}</code></pre>
+      </div>
+      <div>
+        <h3>Reduced-motion preference</h3>
+        <pre><code>@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}</code></pre>
+      </div>
+      <div>
+        <h3>Dark color scheme</h3>
+        <pre><code>@media (prefers-color-scheme: dark) {
+  .grid figure {
+    background-color: #233b30;
+    color: #fff1a3;
+    border-color: #000000;
+  }
+}</code></pre>
+      </div>
+    </div>
+    <p class="small">Full source: <a href="css/style.css">CSS stylesheet</a> and <a href="index.html">HTML website</a>. The site does not use a maximum-width layout constraint.</p>
+  </section>
+  <section aria-labelledby="extras-heading">
+    <h2 id="extras-heading">4. Four additional features</h2>
+    <div class="grid-two">
+      <div class="item"><h3>01 · Custom illustrations</h3><p>All nine starter images were replaced with locally hosted SVG scene illustrations. This gives the gallery a consistent visual identity and keeps the images crisp at different screen sizes.</p></div>
+      <div class="item"><h3>02 · Descriptive captions</h3><p>Each image is paired with a semantic <code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code>, including a title and a short description of the scene.</p></div>
+      <div class="item"><h3>03 · Back-to-top navigation</h3><p>The footer retains a working <code>href="#top"</code> link. Smooth scrolling is enabled by default and disabled when the user requests reduced motion.</p></div>
+      <div class="item"><h3>04 · Keyboard focus indicator</h3><p>The stylesheet includes <code>a:focus-visible</code> with a high-visibility outline so keyboard users can identify the focused link.</p></div>
+    </div>
+  </section>
+  <section aria-labelledby="validation-heading">
+    <h2 id="validation-heading">5. Validation and accessibility evidence</h2>
+    <div class="status">
+      <strong>Verification status: tools not yet run on the published page.</strong>
+      <p>This portfolio includes source-code evidence and a working responsive demonstration. It does not claim a W3C or WAVE pass without an actual validator result. Open the official links below to check the published site and record the findings or attach screenshots in your submission if requested.</p>
+    </div>
+    <ul>
+      <li><a href="https://validator.w3.org/nu/?doc=https%3A%2F%2F251020910758-nmd.github.io%2FWD4E-Intro_to_CSS3%2FRD-week4-final-responsive-project%2F">W3C HTML Validator — inspect the live project</a></li>
+      <li><a href="https://wave.webaim.org/report#/https://251020910758-nmd.github.io/WD4E-Intro_to_CSS3/RD-week4-final-responsive-project/">WAVE accessibility checker — inspect the live project</a></li>
+      <li><a href="css/style.css">View CSS source — color themes, layout and reduced-motion rules</a></li>
+    </ul>
+    <p class="small">Source review confirms all nine HTML images have alt text, the stylesheet contains all four media queries, and the document includes semantic main and heading elements. A source inspection is not a substitute for a W3C or WAVE report.</p>
+  </section>
+  <section aria-labelledby="submission-heading">
+    <h2 id="submission-heading">6. Submission links</h2>
+    <p><strong>Website:</strong> <a href="index.html">Hanoi in Nine Moments — live project</a></p>
+    <p><strong>Written portfolio and responsive demo:</strong> this page (<code>portfolio.html</code>).</p>
+    <p><strong>Source code:</strong> <a href="https://github.com/251020910758-NMD/WD4E-Intro_to_CSS3/tree/main/RD-week4-final-responsive-project">GitHub repository directory</a>.</p>
+  </section>
+</main>
+<footer>
+  <p>Hanoi in Nine Moments · Responsive Web Design Final Portfolio</p>
+  <p><a href="index.html">Return to the main website</a></p>
+</footer>
+<script>
+  const screen = document.getElementById("screen");
+  const screenLabel = document.getElementById("screen-label");
+  const buttons = document.querySelectorAll("[data-width]");
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      const width = Number(button.dataset.width);
+      screen.style.width = width + "px";
+      screenLabel.textContent = "Live preview · " + width + "px wide";
+      for (const other of buttons) {
+        other.setAttribute("aria-pressed", String(other === button));
+      }
+    });
+  }
+</script>
+</body>
+</html>
